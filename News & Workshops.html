@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>News & Workshops - International Potters Association</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/mason-it@1.0.1/dist/mason-it.min.js" defer></script>
+  <script type="text/javascript" src="./app.js" defer></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!--Main Title --><link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Asimovian&family=Chango&family=Fascinate&family=Fredericka+the+Great&family=Fustat:wght@200..800&family=Hubballi&family=Italiana&family=Leckerli+One&family=Ma+Shan+Zheng&family=Monofett&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Protest+Revolution&family=Quicksand:wght@600&family=Sarina&family=Slackside+One&family=Solitreo&family=Train+One&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+  <div class="page-background" aria-hidden="true"></div>
+  <header class="header page-header">
+    <!-- Brand: izquierda -->
+    <div class="page-header-brand">
+      <a href="index.html" class="page-header-link">
+        <span class="page-header-title">International Potters Association</span>
+      </a>
+    </div>
+
+    <!-- Barra superior: login + botón a la derecha -->
+    <div id="header-top-bar">
+        <div><a class="header-btn" href="Login.html"><i class="bi bi-person-circle"></i> Log in</a>/<a class="header-btn" href="Signup.html">Signup</a></div>
+        <button id="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="search-panel"><i class="bi bi-search"></i></button>
+        <button id="theam-switch"> <!-- MODO OSCURO / DARK MODE -------------------------------------------------------------------------------------------------------------------->
+            <i class="bi bi-moon-stars-fill"></i>
+            <i class="bi bi-sun-fill"></i>
+        </button>
+    </div>
+    <div id="search-panel" class="search-panel" aria-hidden="true">
+      <div class="search-panel-inner">
+        <label for="search-input">Browse our collection of amazing studio pottery here!</label>
+        <form class="search-form" action="/search" method="get">
+          <input id="search-input" type="text" name="query" placeholder="Search...">
+          <button id="search-submit" type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <nav id="nav">
+    <ul class="sidebar">
+      <li onclick="hideSidebar()"><a href="#" aria-label="Close navigation menu"><i class="bi bi-x"></i></a></li>
+      <li><a href="index.html"><i class="bi bi-house"></i> HOME</a></li>
+      <li><a href="Our Pottery Art.html">Our Pottery Art</a></li>
+      <li><a href="News%20&%20Workshops.html" class="active">News & Workshops</a></li>
+      <li><a href="Membership%20%26%20Sponsorship.html">Membership & Sponsorship</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+    <ul>
+      <li class="hidenOnMobile"><a href="index.html"><i class="bi bi-house"></i> HOME</a></li>
+      <li class="hidenOnMobile"><a href="Our Pottery Art.html">Our Pottery Art</a></li>
+      <li class="hidenOnMobile"><a href="News%20&%20Workshops.html" class="active">News & Workshops</a></li>
+      <li class="hidenOnMobile"><a href="Membership%20%26%20Sponsorship.html">Membership & Sponsorship</a></li>
+      <li class="hidenOnMobile"><a href="Contact.html">Contact</a></li>
+      <li class="menu-button" onclick="showSidebar()"><a href="#" aria-label="Open navigation menu"><i class="bi bi-list"></i></a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <h1>News & Workshops</h1>
+    <p style="text-align: center; margin-bottom: 2rem;">See what’s cooking in our community</p>
+
+    <section class="categorie-news-wrap">
+      <h3 id="h3-news">Categories</h3>
+      <ul class="btn-news-categorie">
+        <li data-category="all">All</li>
+        <li data-category="work-shops">Work Shops</li>
+        <li data-category="fairs">Fairs</li>
+        <li data-category="articles">Articles</li>
+        <li data-category="exhibitions">Exhibitions</li>
+        <li data-category="upcoming-events">Upcoming Events</li>
+      </ul>
+    </section>
+
+    <section class="news">
+      <div class="news-container news-masonry-grid">
+        <article class="news-card" data-tags="articles">
+          <img src="https://i1-e.pinimg.com/1200x/0a/6f/37/0a6f378f39b7b886706bfbb4e68cf660.jpg" alt="Article of Kenichi Nakaya">
+          <h3>Pott Gallery: Ceramics — A Passing Trend? | Is Craft an Art Form?</h3>
+          <p class="date">March 3, 2026</p>
+          <p>Contemporary ceramics is often perceived as a “trend,” yet its significance goes beyond the ephemeral: it
+            reflects a deeper paradigm shift. In contrast to...</p>
+          <a id="read-more"
+            href="https://madriddesignfestival.lafabrica.com/eventos/pott-gallery-ceramica-una-moda-pasajera-es-la-artesania-un-arte/"
+            class="btn-read-more">Read more</a>
+        </article>
+
+        <article class="news-card" data-tags="fairs">
+          <img
+            src="https://a.1stdibscdn.com/yoonmi-nam-sculptures-cairn-2-5-stack-stacked-takeout-containers-porcelain-sculpture-for-sale/a_1882/a_155115421733604586237/Cairn_2_5_Stack__master.jpg?disable=upscale&auto=webp&quality=60&width=1400"
+            alt="Obra de Yoonmi Nam">
+          <h3>Annual Artisans Fair</h3>
+          <p class="date">February 5, 2026</p>
+          <p>Join us at the International Pottery Fair where our members will be showcasing their best work. Don't miss
+            out!</p>
+          <a href="#" class="btn-read-more">Read more</a>
+        </article>
+
+        <article class="news-card" data-tags="articles">
+          <img
+            src="https://madriddesignfestival.lafabrica.com/wp-content/uploads/2025/12/Deborah-Abizanda-CUEVA-DE-MAR-TURQUESA-2.jpg"
+            alt="Taller">
+          <h3>Material Dialogues: The Fragile, the Solid, the Living</h3>
+          <p class="date">6 Feb — 28 Feb, 2026</p>
+          <p>We are thrilled to announce "Material Dialogues: the Fragile, the Solid, the Living” in The Viridian
+            Gallery, which brings together six artists and designers whose work revolves around the transformation of
+            various materials.</p>
+          <a href="https://madriddesignfestival.lafabrica.com/eventos/dialogos-materiales-lo-fragil-lo-solido-lo-vivo/"
+            class="btn-read-more">Read more</a>
+        </article>
+
+        <article class="news-card" data-tags="exhibitions">
+          <img
+            src="https://www.thisiscolossal.com/wp-content/uploads/2021/10/yee-1-1480x1536.jpg"
+            alt="Taller">
+          <h3>Shattered Porcelain Fragments Are Elegantly Bonded in Kintsugi Sculptures by Yeesookyung</h3>
+          <p class="date">26 Feb - 2 Mar, 2025</p>
+          <p>We are thrilled to announce the launch of this beautiful exhibition of Yeesookyung. 
+            Seoul-based artist Yeesookyung (previously) fuses Korean and Japanese craft traditions in her elegant, 
+            gilded sculptures.</p>
+          <a href="https://www.thisiscolossal.com/2021/10/yeesookyung-kintsugi-sculptures/?utm_source=Pinterest&utm_medium=organic" class="btn-read-more">Read more</a>
+        </article>
+
+        <article class="news-card" data-tags="work-shops,upcoming-events">
+          <img
+            src="https://mariatorne.es/wp-content/uploads/2023/10/curso-anillos-porcelana-5-1152x1536.jpg"
+            alt="Porcelain course for jewelry">
+          <h3>Ceramic Courses with Maria Torne</h3>
+          <p class="date">Mar 19, 2026</p>
+          <p>Maria Torne presents her Madrid-based courses focused on porcelain as the leading material for ceramic
+            jewellery. The programme blends technique and creativity with more than ten years of teaching experience.</p>
+          <a href="https://mariatorne.es/cursos-grupales/" class="btn-read-more">Read more</a>
+        </article>
+
+        <article class="news-card" data-tags="work-shops,upcoming-events">
+          <img
+            src="https://thegeneralco.sg/cdn/shop/products/chawnexampleB.jpg?v=1631174460"
+            alt="Chawan bowls for tea ceremony">
+          <h3>Intensive Chawan Course</h3>
+          <p class="date">Apr 28, 2026</p>
+          <p>Alfonso d'Ors leads a five-session intensive course in Madrid dedicated to the aesthetics, philosophy,
+            modelling and glazing of the iconic tea bowl. Price: 290 EUR including materials.</p>
+          <a href="https://www.infoceramica.com/2026/04/28/curso-intensivo-de-chawan/" class="btn-read-more">Read more</a>
+        </article>
+
+        <article class="news-card" data-tags="work-shops,upcoming-events">
+          <img
+            src="https://nurmi.es/wp-content/uploads/2024/05/Nurmi-Producte-%E2%80%93-Taller_Tazas_09.jpg"
+            alt="Nurmi Ceramics">
+          <h3>Create Your Ideal Mug or Bowl</h3>
+          <p class="date">Saturdays, 10:00 - 12:00</p>
+          <p>Model a ceramic breakfast set with one mug and one plate or bowl at Nurmi Ceramic Studio in Granollers.
+            Designed for adult groups of 3 to 6 people. Price: 55,00 EUR per person.</p>
+          <a href="https://nurmi.es/talleres/" class="btn-read-more">Read more</a>
+        </article>
+
+        <article class="news-card" data-tags="exhibitions">
+          <img
+            src="https://c02.purpledshub.com/uploads/sites/40/2020/04/Hitomi38075-c8e3351-scaled.jpg?webp=1&w=1200"
+            alt="Exhibition of floral pottery inspired by Hitomi Hosono">
+          <h3> Exhibition Hitomi Hosono’s “The White Garden”</h3>
+          <p class="date"> Apr 30, 2025</p>
+          <p>Hitomi Hosono brings precision, delicacy and an intuitive touch to intricate floral creations etched in
+            chalky-white clay, building each vase layer by layer with hand-applied ceramic sprigs.</p>
+          <a href="https://www.artasiapacific.com/shows/hitomi-hosono-s-the-white-garden/" class="btn-read-more">Read more</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -------------------------------------------------------------------------------------------------------------------->
+  <footer class="footer">
+    <p class="copyrights">&copy; 2026 International Potters Association. Todos los derechos reservados a Camila Vilela Hofmann.</p>
+
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h4>Join & Support</h4>
+        <ul>
+          <li><a href="Registration.html">Become a Member</a></li>
+          <li><a href="#">Become a Sponsor</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Our Pottery Art</h4>
+        <ul>
+          <li><a href="Our Pottery Art.html">Our Pottery Art</a></li>
+          <li><a href="Exhibitions.html">Exhibitions</a></li>
+          <li><a href="Events.html">Events</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="Contact.html">Contact Us</a></li>
+          <li><a href="Location.html">Location</a></li>
+          <li><a href="FAQ's.html">FAQ's</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i>Instagram</a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i>YouTube</a>
+          <a href="#" class="social-link"><i class="bi bi-behance"></i>Behance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

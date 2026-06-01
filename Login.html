@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login - International Potters Association</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="./app.js" defer></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!--Main Title --><link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Asimovian&family=Chango&family=Fascinate&family=Fredericka+the+Great&family=Fustat:wght@200..800&family=Hubballi&family=Italiana&family=Leckerli+One&family=Ma+Shan+Zheng&family=Monofett&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Protest+Revolution&family=Quicksand:wght@600&family=Sarina&family=Slackside+One&family=Solitreo&family=Train+One&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+        
+</head>
+<body class="html-user-account account-page account-login" data-account-page="login">
+    <div class="page-background" aria-hidden="true"></div>
+    <div class="signup-login-wrapper">
+        <h1 id="h1-signup-login">Login</h1>
+        <form id= "signup-form" class="signup-form" novalidate>
+            <div class="border-login-input"> <!-- email -->
+                <label for="email-input"><i class="bi bi-envelope-fill"></i></label>
+                <input type="email" name="email" id="email-input" placeholder="Email">
+            </div>
+            <p class="input-error" id="email-error"></p>
+            <div class="border-login-input"> <!-- password -->
+                <label for="password-input"><i class="bi bi-lock-fill"></i></i></label>
+                <input type="password" name="password" id="password-input" placeholder="Password">
+            </div>
+            <p class="input-error" id="password-error"></p>
+            <button class="login-signup-btn" type="submit">Login</button>
+            <p>New here? <a class="account-page-link" id="link_on_user_account" href="Signup.html">Create an account</a></p>
+        </form>
+        
+    </div>
+</body>
+
+</html>

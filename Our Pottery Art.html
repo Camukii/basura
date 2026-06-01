@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Our Pottery Art - International Potters Association</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the exquisite pottery art collection from our talented members.">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/mason-it@1.0.1/dist/mason-it.min.js" defer></script>
+  <script type="text/javascript" src="./app.js" defer></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!--Main Title --><link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Asimovian&family=Chango&family=Fascinate&family=Fredericka+the+Great&family=Fustat:wght@200..800&family=Hubballi&family=Italiana&family=Leckerli+One&family=Ma+Shan+Zheng&family=Monofett&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Protest+Revolution&family=Quicksand:wght@600&family=Sarina&family=Slackside+One&family=Solitreo&family=Train+One&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+  <div class="page-background" aria-hidden="true"></div>
+  <header class="header page-header">
+    <!-- Brand: izquierda -->
+    <div class="page-header-brand">
+      <a href="index.html" class="page-header-link">
+        <span class="page-header-title">International Potters Association</span>
+      </a>
+    </div>
+
+<!-- Barra superior: login + botón a la derecha -->
+    <div id="header-top-bar">
+        <div><a class="header-btn" href="Login.html"><i class="bi bi-person-circle"></i> Log in</a>/<a class="header-btn" href="Signup.html">Signup</a></div>
+        <button id="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="search-panel"><i class="bi bi-search"></i></button>
+        <button id="theam-switch"> <!-- MODO OSCURO / DARK MODE -------------------------------------------------------------------------------------------------------------------->
+            <i class="bi bi-moon-stars-fill"></i>
+            <i class="bi bi-sun-fill"></i>
+        </button>
+    </div>
+    <div id="search-panel" class="search-panel" aria-hidden="true">
+      <div class="search-panel-inner">
+        <label for="search-input">Browse our collection of amazing studio pottery here!</label>
+        <form class="search-form" action="/search" method="get">
+          <input id="search-input" type="text" name="query" placeholder="Search...">
+          <button id="search-submit" type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu -->
+  <nav id="nav">
+    <ul class="sidebar">
+      <li onclick="hideSidebar()"><a href="#" aria-label="Close navigation menu"><i class="bi bi-x"></i></a></li>
+      <li><a href="index.html"><i class="bi bi-house"></i> HOME</a></li>
+      <li><a href="Our Pottery Art.html" class="active">Our Pottery Art</a></li>
+      <li><a href="News%20&%20Workshops.html">News & Workshops</a></li>
+      <li><a href="Membership%20%26%20Sponsorship.html">Membership & Sponsorship</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+    <ul>
+      <li class="hidenOnMobile"><a href="index.html"><i class="bi bi-house"></i> HOME</a></li>
+      <li class="hidenOnMobile"><a href="Our Pottery Art.html" class="active">Our Pottery Art</a></li>
+      <li class="hidenOnMobile"><a href="News%20&%20Workshops.html">News & Workshops</a></li>
+      <li class="hidenOnMobile"><a href="Membership%20%26%20Sponsorship.html">Membership & Sponsorship</a></li>
+      <li class="hidenOnMobile"><a href="Contact.html">Contact</a></li>
+      <li class="menu-button" onclick="showSidebar()"><a href="#" aria-label="Open navigation menu"><i class="bi bi-list"></i></a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <section class="intro-section">
+      <h1>Our Pottery Gallery</h1>
+      <p>
+        Welcome to our curated gallery. Here we showcase the finest works from our members, ranging from traditional
+        wheel-thrown pieces to modern hand-built sculptures. Each piece tells a unique story.
+      </p>
+    </section>
+
+    <section class="pottery-members-container pottery-gallery-grid" data-mason-grid>
+
+      <figure class="member-card gallery-card gallery-card-tall">
+        <img src="https://www.nohaymapas.com/cdn/shop/files/56267840-9C42-4C3B-93D2-1C7E34F909E0_900x.jpg?v=1719392048"
+          alt="Niño Jacinto">
+        <figcaption>
+          <h3 class="h3-gallery">Arttoys</h3>
+          <p class="p-gallery">by No Hay Mapas</p>
+        </figcaption>
+      </figure>
+
+      <figure class="member-card gallery-card">
+        <img src="https://gnfworldwide.com/wp-content/uploads/2025/03/8.jpg" alt="Modern Cup">
+        <figcaption>
+          <h3 class="h3-gallery">Minimalist Art at Home</h3>
+          <p class="p-gallery">by HILARIO </p>
+        </figcaption>
+      </figure>
+
+      <figure class="member-card gallery-card gallery-card-featured">
+        <img src="https://tanata.es/wp-content/uploads/2025/12/Babosas-bodegon-pared-510x510.jpg" alt="Ceramic Set">
+        <figcaption>
+          <h3 class="h3-gallery">Stick to the wall</h3>
+          <p class="p-gallery">by Tánata</p>
+        </figcaption>
+      </figure>
+
+      <figure class="member-card gallery-card">
+        <img src="https://www.querico.be/storage/pictures/large/gallery-1_2.JPG" alt="Sculpture">
+        <figcaption>
+          <h3 class="h3-gallery">Abstract Form</h3>
+          <p class="p-gallery">by Que Rico</p>
+        </figcaption>
+      </figure>
+
+      <figure class="member-card gallery-card gallery-card-wide">
+        <img src="https://www.hkliving.com/media/w0gemix2/kst2002_eg.jpg?rnd=134127730131430000"
+          alt="70s ceramics: Van Gogh coffee mugs">
+        <figcaption>
+          <h3 class="h3-gallery">70s ceramics</h3>
+          <p class="p-gallery">by HKLIVING</p>
+        </figcaption>
+      </figure>
+
+      <figure class="member-card gallery-card">
+        <img
+          src="https://images.unsplash.com/photo-1736124708887-eea9a4a404bc?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Earthen Bowl">
+        <figcaption>
+          <h3 class="h3-gallery">Earth & Fire</h3>
+          <p class="p-gallery">by Marcus Chen</p>
+        </figcaption>
+      </figure>
+
+    </section>
+
+  </main>
+  <!-- Footer -------------------------------------------------------------------------------------------------------------------->
+  <footer class="footer">
+    <p class="copyrights">&copy; 2026 International Potters Association. Todos los derechos reservados a Camila Vilela Hofmann.</p>
+
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h4>Join & Support</h4>
+        <ul>
+          <li><a href="Registration.html">Become a Member</a></li>
+          <li><a href="#">Become a Sponsor</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Our Pottery Art</h4>
+        <ul>
+          <li><a href="Our Pottery Art.html">Our Pottery Art</a></li>
+          <li><a href="Exhibitions.html">Exhibitions</a></li>
+          <li><a href="Events.html">Events</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="Contact.html">Contact Us</a></li>
+          <li><a href="Location.html">Location</a></li>
+          <li><a href="FAQ's.html">FAQ's</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i>Instagram</a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i>YouTube</a>
+          <a href="#" class="social-link"><i class="bi bi-behance"></i>Behance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

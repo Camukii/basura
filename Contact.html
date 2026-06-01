@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - International Potters Association</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the International Potters Association and find studio locations.">
+
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="./app.js" defer></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Asimovian&family=Chango&family=Fascinate&family=Fredericka+the+Great&family=Fustat:wght@200..800&family=Hubballi&family=Italiana&family=Leckerli+One&family=Ma+Shan+Zheng&family=Monofett&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Protest+Revolution&family=Quicksand:wght@600&family=Sarina&family=Slackside+One&family=Solitreo&family=Train+One&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="page-background" aria-hidden="true"></div>
+
+  <header class="header page-header">
+        <!-- Brand: izquierda -->
+    <div class="page-header-brand">
+      <a href="index.html" class="page-header-link">
+        <span class="page-header-title">International Potters Association</span>
+      </a>
+    </div>
+
+        <!-- Barra superior: login + botón a la derecha -->
+    <div id="header-top-bar">
+            <div><a class="header-btn" href="Login.html"><i class="bi bi-person-circle"></i> Log in</a>/<a class="header-btn" href="Signup.html">Signup</a></div>
+            <button id="search-toggle" type="button" aria-label="Open search" aria-expanded="false" aria-controls="search-panel"><i class="bi bi-search"></i></button>
+            <button id="theam-switch"> <!-- MODO OSCURO / DARK MODE -------------------------------------------------------------------------------------------------------------------->
+                <i class="bi bi-moon-stars-fill"></i>
+                <i class="bi bi-sun-fill"></i>
+            </button>
+    </div>
+    <div id="search-panel" class="search-panel" aria-hidden="true">
+      <div class="search-panel-inner">
+        <label for="search-input">Browse our collection of amazing studio pottery here!</label>
+        <form class="search-form" action="/search" method="get">
+          <input id="search-input" type="text" name="query" placeholder="Search...">
+          <button id="search-submit" type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+    <nav id="nav">
+        <ul class="sidebar">
+            <li onclick="hideSidebar()"><a href="#" aria-label="Close navigation menu"><i class="bi bi-x"></i></a></li>
+            <li><a href="index.html"><i class="bi bi-house"></i> HOME</a></li>
+            <li><a href="Our Pottery Art.html">Our Pottery Art</a></li>
+            <li><a href="News%20&%20Workshops.html">News & Workshops</a></li>
+            <li><a href="Membership%20%26%20Sponsorship.html">Membership & Sponsorship</a></li>
+            <li><a href="Contact.html" class="active">Contact</a></li>
+        </ul>
+        <ul>
+            <li class="hidenOnMobile"><a href="index.html"><i class="bi bi-house"></i> HOME</a></li>
+            <li class="hidenOnMobile"><a href="Our Pottery Art.html">Our Pottery Art</a></li>
+            <li class="hidenOnMobile"><a href="News%20&%20Workshops.html">News & Workshops</a></li>
+            <li class="hidenOnMobile"><a href="Membership%20%26%20Sponsorship.html">Membership & Sponsorship</a></li>
+            <li class="hidenOnMobile"><a href="Contact.html" class="active">Contact</a></li>
+            <li class="menu-button" onclick="showSidebar()"><a href="#" aria-label="Open navigation menu"><i class="bi bi-list"></i></a></li>
+        </ul>
+    </nav>
+
+    <main class="main">
+        <section class="intro-section">
+            <h1>Contact Us</h1>
+            <p>Explore our associated studios through a single interactive directory. Open each accordion item to view the member image, contact information, rating and exact location.</p>
+        </section>
+
+        <section class="studio-directory">
+            <h2 class="title-h2">Studio Directory</h2>
+            <p class="studio-directory-intro">Click on a studio to reveal its full contact and where are located 🗺️</p>
+
+            <details class="studio-accordion" open>
+                <summary class="studio-summary">
+                    <img src="https://gnfworldwide.com/wp-content/uploads/2025/03/6.jpg" alt="Hilario Studio Pottery">
+                    <span class="studio-summary-copy">
+                        <strong>Hilario Studio Pottery</strong>
+                        <small>Chamberi, Madrid</small>
+                    </span>
+                    <span class="material-symbols-outlined studio-summary-icon">expand_more</span>
+                </summary>
+                <div class="studio-panel">
+                    <article class="studio-card">
+                        <img class="studio-card-image" src="https://gnfworldwide.com/wp-content/uploads/2025/03/6.jpg" alt="Hilario Studio Pottery">
+                        <div class="studio-card-copy">
+                            <h3>Hilario Studio Pottery</h3>
+                            <p><strong>Contact:</strong> info@hilario.store</p>
+                            <p><strong>Address:</strong> Calle de Sandoval, 13, Chamberi, 28010 Madrid</p>
+                            <p><strong>Website:</strong> <a href="https://www.hilario.store/">hilario.store</a></p>
+                            <div class="rating studio-rating-card" data-studio="hilario-pottery">
+                                <div class="rating-stars">
+                                    <input type="radio" name="rating-hilario-pottery" id="hilario-pottery-star5" value="5"><label for="hilario-pottery-star5">⭐</label>
+                                    <input type="radio" name="rating-hilario-pottery" id="hilario-pottery-star4" value="4"><label for="hilario-pottery-star4">⭐</label>
+                                    <input type="radio" name="rating-hilario-pottery" id="hilario-pottery-star3" value="3"><label for="hilario-pottery-star3">⭐</label>
+                                    <input type="radio" name="rating-hilario-pottery" id="hilario-pottery-star2" value="2"><label for="hilario-pottery-star2">⭐</label>
+                                    <input type="radio" name="rating-hilario-pottery" id="hilario-pottery-star1" value="1"><label for="hilario-pottery-star1">⭐</label>
+                                </div>
+                                <span class="rating-value">No rating yet</span>
+                            </div>
+                        </div>
+                    </article>
+                    <iframe src="https://www.google.com/maps?q=Calle%20de%20Sandoval%2C%2013%2C%20Chamber%C3%AD%2C%2028010%20Madrid&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Hilario map"></iframe>
+                </div>
+            </details>
+
+            <details class="studio-accordion">
+                <summary class="studio-summary">
+                    <img src="https://www.dclaystudio.com/2021/wp-content/uploads/2021/05/sin-titulo-3322-scaled.jpg" alt="Dclay Ceramic Studio">
+                    <span class="studio-summary-copy">
+                        <strong>Dclay Ceramic Studio</strong>
+                        <small>Carabanchel, Madrid</small>
+                    </span>
+                    <span class="material-symbols-outlined studio-summary-icon">expand_more</span>
+                </summary>
+                <div class="studio-panel">
+                    <article class="studio-card">
+                        <img class="studio-card-image" src="https://www.dclaystudio.com/2021/wp-content/uploads/2021/05/sin-titulo-3322-scaled.jpg" alt="Dclay Ceramic Studio">
+                        <div class="studio-card-copy">
+                            <h3>Dclay Ceramic Studio</h3>
+                            <p><strong>Contact:</strong> info@dclaystudio.com | +34 635 66 55 87</p>
+                            <p><strong>Address:</strong> C. de Joaquin Martin, 13, Carabanchel, 28019 Madrid</p>
+                            <p><strong>Website:</strong> <a href="https://www.dclaystudio.com/">dclaystudio.com</a></p>
+                            <div class="rating studio-rating-card" data-studio="dclay-studio">
+                                <div class="rating-stars">
+                                    <input type="radio" name="rating-dclay-studio" id="dclay-studio-star5" value="5"><label for="dclay-studio-star5">⭐</label>
+                                    <input type="radio" name="rating-dclay-studio" id="dclay-studio-star4" value="4"><label for="dclay-studio-star4">⭐</label>
+                                    <input type="radio" name="rating-dclay-studio" id="dclay-studio-star3" value="3"><label for="dclay-studio-star3">⭐</label>
+                                    <input type="radio" name="rating-dclay-studio" id="dclay-studio-star2" value="2"><label for="dclay-studio-star2">⭐</label>
+                                    <input type="radio" name="rating-dclay-studio" id="dclay-studio-star1" value="1"><label for="dclay-studio-star1">⭐</label>
+                                </div>
+                                <span class="rating-value">No rating yet</span>
+                            </div>
+                        </div>
+                    </article>
+                    <iframe src="https://www.google.com/maps?q=C.%20de%20Joaqu%C3%ADn%20Mart%C3%ADn%2C%2013%2C%20Carabanchel%2C%2028019%20Madrid&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Dclay map"></iframe>
+                </div>
+            </details>
+
+            <details class="studio-accordion">
+                <summary class="studio-summary">
+                    <img src="https://hndsm.com/cdn/shop/articles/DSC00887_1950x.jpg?v=1692031788" alt="Grumpy Kid Studio">
+                    <span class="studio-summary-copy">
+                        <strong>Grumpy Kid Studio</strong>
+                        <small>Montreal, Quebec</small>
+                    </span>
+                    <span class="material-symbols-outlined studio-summary-icon">expand_more</span>
+                </summary>
+                <div class="studio-panel">
+                    <article class="studio-card">
+                        <img class="studio-card-image" src="https://hndsm.com/cdn/shop/articles/DSC00887_1950x.jpg?v=1692031788" alt="Grumpy Kid Studio">
+                        <div class="studio-card-copy">
+                            <h3>Grumpy Kid Studio</h3>
+                            <p><strong>Contact:</strong> Instagram DM recommended: <a href="https://www.instagram.com/garbo.zhu">@garbo.zhu</a></p>
+                            <p><strong>Address:</strong> Montreal, Quebec, Canada</p>
+                            <div class="rating studio-rating-card" data-studio="grumpy-kid-studio">
+                                <div class="rating-stars">
+                                    <input type="radio" name="rating-grumpy-kid-studio" id="grumpy-kid-studio-star5" value="5"><label for="grumpy-kid-studio-star5">⭐</label>
+                                    <input type="radio" name="rating-grumpy-kid-studio" id="grumpy-kid-studio-star4" value="4"><label for="grumpy-kid-studio-star4">⭐</label>
+                                    <input type="radio" name="rating-grumpy-kid-studio" id="grumpy-kid-studio-star3" value="3"><label for="grumpy-kid-studio-star3">⭐</label>
+                                    <input type="radio" name="rating-grumpy-kid-studio" id="grumpy-kid-studio-star2" value="2"><label for="grumpy-kid-studio-star2">⭐</label>
+                                    <input type="radio" name="rating-grumpy-kid-studio" id="grumpy-kid-studio-star1" value="1"><label for="grumpy-kid-studio-star1">⭐</label>
+                                </div>
+                                <span class="rating-value">No rating yet</span>
+                            </div>
+                        </div>
+                    </article>
+                    <iframe src="https://www.google.com/maps?q=Montr%C3%A9al%2C%20Qu%C3%A9bec%2C%20Canada&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Grumpy Kid Studio map"></iframe>
+                </div>
+            </details>
+
+            <details class="studio-accordion">
+                <summary class="studio-summary">
+                    <img src="https://cdn.shopify.com/s/files/1/0242/9140/9983/files/DSF7747-1_bn_1971e5e4-c1b3-4e9a-b3fc-18ea759dfc39_480x480.jpg?v=1650831016" alt="No Hay Mapas">
+                    <span class="studio-summary-copy">
+                        <strong>No Hay Mapas</strong>
+                        <small>Las Rozas de Madrid</small>
+                    </span>
+                    <span class="material-symbols-outlined studio-summary-icon">expand_more</span>
+                </summary>
+                <div class="studio-panel">
+                    <article class="studio-card">
+                        <img class="studio-card-image" src="https://cdn.shopify.com/s/files/1/0242/9140/9983/files/DSF7747-1_bn_1971e5e4-c1b3-4e9a-b3fc-18ea759dfc39_480x480.jpg?v=1650831016" alt="No Hay Mapas">
+                        <div class="studio-card-copy">
+                            <h3>No Hay Mapas</h3>
+                            <p><strong>Contact:</strong> mariana@nohaymapas.com</p>
+                            <p><strong>Address:</strong> C. Martin Iriarte, 28290 Las Rozas de Madrid, Madrid</p>
+                            <p><strong>Website:</strong> <a href="https://www.nohaymapas.com/?srsltid=AfmBOopkRlwCiQVRdDkhqK4HwAvBZECRsFwDH2rHOs5giJjplV5QHYy0">nohaymapas.com</a></p>
+                            <div class="rating studio-rating-card" data-studio="no-hay-mapas">
+                                <div class="rating-stars">
+                                    <input type="radio" name="rating-no-hay-mapas" id="no-hay-mapas-star5" value="5"><label for="no-hay-mapas-star5">⭐</label>
+                                    <input type="radio" name="rating-no-hay-mapas" id="no-hay-mapas-star4" value="4"><label for="no-hay-mapas-star4">⭐</label>
+                                    <input type="radio" name="rating-no-hay-mapas" id="no-hay-mapas-star3" value="3"><label for="no-hay-mapas-star3">⭐</label>
+                                    <input type="radio" name="rating-no-hay-mapas" id="no-hay-mapas-star2" value="2"><label for="no-hay-mapas-star2">⭐</label>
+                                    <input type="radio" name="rating-no-hay-mapas" id="no-hay-mapas-star1" value="1"><label for="no-hay-mapas-star1">⭐</label>
+                                </div>
+                                <span class="rating-value">No rating yet</span>
+                            </div>
+                        </div>
+                    </article>
+                    <iframe src="https://www.google.com/maps?q=C.%20Mart%C3%ADn%20Iriarte%2C%2028290%20Las%20Rozas%20de%20Madrid%2C%20Madrid&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="No Hay Mapas map"></iframe>
+                </div>
+            </details>
+
+            <details class="studio-accordion">
+                <summary class="studio-summary">
+                    <img src="https://tanata.es/wp-content/uploads/2021/07/Foto-guia-repsol-Cesar-Cid.jpg" alt="tanata">
+                    <span class="studio-summary-copy">
+                        <strong>tanata</strong>
+                        <small>Moncloa - Aravaca, Madrid</small>
+                    </span>
+                    <span class="material-symbols-outlined studio-summary-icon">expand_more</span>
+                </summary>
+                <div class="studio-panel">
+                    <article class="studio-card">
+                        <img class="studio-card-image" src="https://tanata.es/wp-content/uploads/2021/07/Foto-guia-repsol-Cesar-Cid.jpg" alt="tanata">
+                        <div class="studio-card-copy">
+                            <h3>tanata</h3>
+                            <p><strong>Contact:</strong> hello@tanata.es</p>
+                            <p><strong>Address:</strong> C. Sextante, 37, G, Moncloa - Aravaca, 28023 Madrid</p>
+                            <p><strong>Website:</strong> <a href="https://tanata.es/">tanata.es</a></p>
+                            <div class="rating studio-rating-card" data-studio="tanata">
+                                <div class="rating-stars">
+                                    <input type="radio" name="rating-tanata" id="tanata-star5" value="5"><label for="tanata-star5">⭐</label>
+                                    <input type="radio" name="rating-tanata" id="tanata-star4" value="4"><label for="tanata-star4">⭐</label>
+                                    <input type="radio" name="rating-tanata" id="tanata-star3" value="3"><label for="tanata-star3">⭐</label>
+                                    <input type="radio" name="rating-tanata" id="tanata-star2" value="2"><label for="tanata-star2">⭐</label>
+                                    <input type="radio" name="rating-tanata" id="tanata-star1" value="1"><label for="tanata-star1">⭐</label>
+                                </div>
+                                <span class="rating-value">No rating yet</span>
+                            </div>
+                        </div>
+                    </article>
+                    <iframe src="https://www.google.com/maps?q=C.%20Sextante%2C%2037%2C%20Moncloa%20-%20Aravaca%2C%2028023%20Madrid&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="tanata map"></iframe>
+                </div>
+            </details>
+
+            <details class="studio-accordion">
+                <summary class="studio-summary">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSESrcdlaiaPrwen9ND5jfZvM49b2PmrIi19w&s" alt="Que Rico">
+                    <span class="studio-summary-copy">
+                        <strong>Que Rico</strong>
+                        <small>Sint-Michiels, Belgium</small>
+                    </span>
+                    <span class="material-symbols-outlined studio-summary-icon">expand_more</span>
+                </summary>
+                <div class="studio-panel">
+                    <article class="studio-card">
+                        <img class="studio-card-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSESrcdlaiaPrwen9ND5jfZvM49b2PmrIi19w&s" alt="Que Rico">
+                        <div class="studio-card-copy">
+                            <h3>Que Rico</h3>
+                            <p><strong>Contact:</strong> hola@querico.be</p>
+                            <p><strong>Address:</strong> Vaartdijkstraat 24/2, 8200 Sint-Michiels, Belgium</p>
+                            <p><strong>Website:</strong> <a href="https://www.querico.be/">querico.be</a></p>
+                            <div class="rating studio-rating-card" data-studio="que-rico">
+                                <div class="rating-stars">
+                                    <input type="radio" name="rating-que-rico" id="que-rico-star5" value="5"><label for="que-rico-star5">⭐</label>
+                                    <input type="radio" name="rating-que-rico" id="que-rico-star4" value="4"><label for="que-rico-star4">⭐</label>
+                                    <input type="radio" name="rating-que-rico" id="que-rico-star3" value="3"><label for="que-rico-star3">⭐</label>
+                                    <input type="radio" name="rating-que-rico" id="que-rico-star2" value="2"><label for="que-rico-star2">⭐</label>
+                                    <input type="radio" name="rating-que-rico" id="que-rico-star1" value="1"><label for="que-rico-star1">⭐</label>
+                                </div>
+                                <span class="rating-value">No rating yet</span>
+                            </div>
+                        </div>
+                    </article>
+                    <iframe src="https://www.google.com/maps?q=Vaartdijkstraat%2024%2F2%208200%20Sint-Michiels%20Belgium&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Que Rico map"></iframe>
+                </div>
+            </details>
+
+            <details class="studio-accordion">
+                <summary class="studio-summary">
+                    <img src="./by___felicia.png" alt="Felicia Studio">
+                    <span class="studio-summary-copy">
+                        <strong>Felicia Studio</strong>
+                        <small>Bandung, Indonesia</small>
+                    </span>
+                    <span class="material-symbols-outlined studio-summary-icon">expand_more</span>
+                </summary>
+                <div class="studio-panel">
+                    <article class="studio-card">
+                        <img class="studio-card-image" src="./by___felicia.png" alt="Felicia Studio">
+                        <div class="studio-card-copy">
+                            <h3>Felicia Studio</h3>
+                            <p><strong>Contact:</strong><a href="https://www.instagram.com/by___felicia/" target="_blank" rel="noopener noreferrer">@by___felicia/</a></p>
+                            <p><strong>Address:</strong> Bopie Cafe, Bandung, Indonesia</p>
+                            <p><strong>Website:</strong> <a href="https://www.feliciaceramics.com/collections/all?page=2">feliciaceramics.com</a></p>
+                            <div class="rating studio-rating-card" data-studio="by___felicia">
+                                <div class="rating-stars">
+                                    <input type="radio" name="rating-by___felicia" id="by___felicia-star5" value="5"><label for="by___felicia-star5">⭐</label>
+                                    <input type="radio" name="rating-by___felicia" id="by___felicia-star4" value="4"><label for="by___felicia-star4">⭐</label>
+                                    <input type="radio" name="rating-by___felicia" id="by___felicia-star3" value="3"><label for="by___felicia-star3">⭐</label>
+                                    <input type="radio" name="rating-by___felicia" id="by___felicia-star2" value="2"><label for="by___felicia-star2">⭐</label>
+                                    <input type="radio" name="rating-by___felicia" id="by___felicia-star1" value="1"><label for="by___felicia-star1">⭐</label>
+                                </div>
+                                <span class="rating-value">No rating yet</span>
+                            </div>
+                        </div>
+                    </article>
+                    <iframe src="https://www.google.com/maps?q=Bopie%20Caf%C3%A9%2C%20Bandung%2C%20Indonesia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Felicia Studio map"></iframe>
+                </div>
+            </details>
+        </section>
+
+        <section class="contact-hq">
+            <h2 class="title-h2">Association Headquarters</h2>
+            <ul class="contact-hq-list">
+                <li><span class="material-symbols-outlined contact-icon">email</span> info@pottersassociation.org</li>
+                <li><span class="material-symbols-outlined contact-icon">location_on</span> 123 Ceramic Lane, Art District</li>
+                <li><span class="material-symbols-outlined contact-icon">call</span> +1 (555) 123-4567</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="copyrights">&copy; 2026 International Potters Association. Todos los derechos reservados a Camila Vilela Hofmann.</p>
+
+        <div class="footer-columns">
+            <div class="footer-column">
+                <h4>Join & Support</h4>
+                <ul>
+                    <li><a href="Registration.html">Become a Member</a></li>
+                    <li><a href=".">Become a Sponsor</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Our Pottery Art</h4>
+                <ul>
+                    <li><a href="Our Pottery Art.html">Our Pottery Art</a></li>
+                    <li><a href="Exhibitions.html">Exhibitions</a></li>
+                    <li><a href="Events.html">Events</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="Contact.html">Contact Us</a></li>
+                    <li><a href="Location.html">Location</a></li>
+                    <li><a href="FAQ's.html">FAQ's</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="." class="social-link"><i class="bi bi-instagram"></i>Instagram</a>
+                    <a href="." class="social-link"><i class="bi bi-youtube"></i>YouTube</a>
+                    <a href="." class="social-link"><i class="bi bi-behance"></i>Behance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
